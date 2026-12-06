@@ -1,0 +1,1 @@
+<html><body style=font-family:Arial;margin:40px><h1>Student Mark Management System (MarkWebApp)</h1><ul><li><a href=markadd.jsp>1. Add Student Marks</a></li><li><a href=markdisplay.jsp>2. View All Student Marks</a></li><li><a href=markupdate.jsp>3. Update Student Marks</a></li><li><a href=markdelete.jsp>4. Delete Student Marks</a></li></ul></body></html>
